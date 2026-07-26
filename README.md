@@ -13,7 +13,7 @@ An end-to-end ETL Pipeline project using the Spotify Tracks Dataset.
 ## Project Status
 In Progress
 - [x] Project Initialization
-- [ ] Data Profiling
+- [x] Data Profiling
 - [ ] ETL Development
 - [ ] Data Warehouse
 - [ ] Dashboard

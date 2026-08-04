@@ -1,0 +1,8 @@
+IF DB_ID('SpotifyDW') IS NULL
+BEGIN
+    CREATE DATABASE SpotifyDW;
+END
+GO
+
+USE SpotifyDW;
+GO

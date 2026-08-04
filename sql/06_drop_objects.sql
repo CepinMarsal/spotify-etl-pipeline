@@ -1,0 +1,12 @@
+USE SpotifyDW;
+GO
+
+DROP VIEW IF EXISTS dbo.vwTrackSummary;
+GO
+
+DROP TABLE IF EXISTS dbo.FactTrack;
+DROP TABLE IF EXISTS dbo.DimDate;
+DROP TABLE IF EXISTS dbo.DimGenre;
+DROP TABLE IF EXISTS dbo.DimAlbum;
+DROP TABLE IF EXISTS dbo.DimArtist;
+GO
